@@ -47,3 +47,4 @@ Pentru înscriere în program este necesară participarea la workshop-ul „Care
 # Projects
 
 1. Autonomous Agricultural Robot for Precision Seeding, Irrigation, and Crop Management (stud. Amalia Elena Marin, stud. Dalia Meshinsh, stud.Robert Untea)
+2. Integrating BMS, IoT, and AI for Adaptive Smart Building Control (stud. Cosmin Strugariu, stud, Alexandru-Mihail Dan, stud. Robert-Gabriel Ungureanu)

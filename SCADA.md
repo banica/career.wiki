@@ -48,3 +48,43 @@ Pentru înscriere în program este necesară participarea la workshop-ul „Care
 
 1. Autonomous Agricultural Robot for Precision Seeding, Irrigation, and Crop Management (stud. Amalia Elena Marin, stud. Dalia Meshinsh, stud.Robert Untea)
 2. Integrating BMS, IoT, and AI for Adaptive Smart Building Control (stud. Cosmin Strugariu, stud, Alexandru-Mihail Dan, stud. Robert-Gabriel Ungureanu)
+
+
+## 🧾 Lista Workshop
+
+### 🔹 Legendă
+| Emoji | Semnificație |
+|:------|:--------------|
+| ✅ | Admis – Done almost everything needed for this workshop |
+| ⚠️ | Pre-admis – Not yet everything, but still good progress |
+| 🚫 | Pre-respins – Less than needed, not yet good progress |
+| ❌ | Respins – Rejected, canceled, or no progress at all |
+| 🎓 | Pre-student / statut educațional |
+
+---
+
+### 📋 Tabel participanți
+
+| Nr. | Nume și Prenume | Alte Detalii | Status 1 | Status 2 |
+|:---:|------------------|---------------|:---------:|:---------:|
+| 1 | Andrieș-Georgian Alin | 342B4 | ❌ Respins | |
+| 2 | Cioloca Alexandru | | ⚠️ Pre-admis | |
+| 3 | Codrescu Radu | | ✅ Admis | |
+| 4 | Dumitru Denis-Marian | | 🚫 Pre-respins | |
+| 5 | Fota Robert-Daniel | | 🚫 Pre-respins | |
+| 6 | Grigore Vlad | Online | ⚠️ Pre-admis | |
+| 7 | Grădincia Roberto-Marius | | ✅ Admis | |
+| 8 | Manolescu Edward | | ⚠️ Pre-admis | 🎓 Pre-student Electronica |
+| 9 | Marin Amalia-Elena | | ✅ Admis | |
+| 10 | Meshinsh Dalia | | ⚠️ Pre-admis | |
+| 11 | Paraschiv Constantin | | ❌ Respins | |
+| 12 | Popescu Ștefan Lucian | | ✅ Admis | |
+| 13 | Trăistaru Alexandru Mihai | | ✅ Admis | |
+| 14 | Untea Robert | | ✅ Admis | |
+| 15 | Ungureanu Gabriel Constantin | Mecatronică / MA2 | ❌ Respins | |
+| 16 | Alin Marian | Pre-doctorat | ⚠️ Pre-admis | |
+
+
+
+
+

@@ -74,7 +74,7 @@ Pentru înscriere în program este necesară participarea la workshop-ul „Care
 | 5 | Fota Robert-Daniel | | 🚫 Pre-respins | |
 | 6 | Grigore Vlad | Online | ⚠️ Pre-admis | |
 | 7 | Grădincia Roberto-Marius | | ✅ Admis | |
-| 8 | Manolescu Edward | | ⚠️ Pre-admis | 🎓 Pre-student Electronica |
+| 8 | Manolescu Edward | 🎓 Pre-student Electronica | ⚠️ Pre-admis |  |
 | 9 | Marin Amalia-Elena | | ✅ Admis | |
 | 10 | Meshinsh Dalia | | ⚠️ Pre-admis | |
 | 11 | Paraschiv Constantin | | ❌ Respins | |

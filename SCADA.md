@@ -37,16 +37,13 @@ Pentru înscriere în program este necesară participarea la workshop-ul „Care
 
 ## Orar
 
-| Tip       | Data       | Zi        | Ora    | Laborator     | Laborant                         |
-|------------|------------|-----------|--------|----------------|----------------------------------|
-| **Fizic**  | 22 Oct     | Miercuri  | 18:30 | ED008a         | drd.ing.dipl. Marian Bănică      |
-| **Fizic**  | 24 Oct     | Vineri    | 18:30 | ED008a         | drd.ing.dipl. Marian Bănică      |
-| **Fizic**  | 29 Oct     | Miercuri  | 18:30 | ED008a         | drd.ing.dipl. Marian Bănică      |
-| **Fizic**  | 31 Oct     | Vineri    | 18:30 | ED008a         | drd.ing.dipl. Marian Bănică      |
-| **Online** | 22 Oct     | Miercuri  | 20:30 | Google Meet    | ing. Radu Lupascu                |
-| **Online** | 28 Oct     | Marți     | 20:30 | Google Meet    | ing. Radu Lupascu                |
-| **Online** | 29 Oct     | Miercuri  | 20:30 | Google Meet    | ing. Radu Lupascu                |
-| **Online** | 4 Nov*     | Marți     | 20:30 | Google Meet    | ing. Radu Lupascu                |
+## Program Laboratoare
+
+| Tip       | Detalii |
+|------------|----------|
+| **Fizic**  | **Date:** 22, 24, 29, 31 Oct<br>**Ora:** 18:30<br>**Laborator:** ED008a<br>**Laborant:** drd.ing.dipl. Marian Bănică |
+| **Online** | **Date:** 22, 28, 29 Oct, 4 Nov*<br>**Ora:** 20:30<br>**Platformă:** Google Meet<br>**Laborant:** ing. Radu Lupascu |
+
 
 # Projects
 

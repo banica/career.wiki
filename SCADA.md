@@ -5,10 +5,14 @@
 
 Program de proiecte SCADA cu o durată minimă de 3 luni, dedicat studenților pasionați de automatizări și tehnologii industriale.
 
+
 ## Criterii de selecție
-* Seriozitate
-* Curiozitate
-* Nu sunt necesare cunoștințe tehnice prealabile
+
+| Criteriu | Descriere |
+|-----------|------------|
+| **Seriozitate** | Implică punctualitate, atenție la detalii și capacitatea de concentrare profundă („deep work”). Ne dorim o atitudine profesională și un mod de lucru riguros, asemănător celui german — în care fiecare sarcină este tratată cu responsabilitate și consecvență. |
+| **Curiozitate** | Nu întotdeauna lucrurile ies din prima încercare. Este importantă dorința de a explora, de a învăța din greșeli și de a duce proiectele la bun sfârșit — chiar dacă rezultatul final nu este perfect. Perseverența și dorința de învățare continuă sunt esențiale. |
+| **Cunoștințe tehnice prealabile** | Nu sunt necesare. La acest nivel, cunoștințele anterioare sunt de obicei teoretice și limitate la un număr redus de tehnologii și instrumente. Accentul se pune pe potențial, interes și capacitatea de a învăța prin practică. |
 
 ## Cine poate participa
 

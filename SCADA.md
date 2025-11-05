@@ -64,26 +64,7 @@ Pentru înscriere în program este necesară participarea la workshop-ul „Care
 
 ---
 
-### 📋 Tabel participanți
 
-| Nr. | Nume și Prenume | Alte Detalii | Status 1 | Status 2 |
-|:---:|------------------|---------------|:---------:|:---------:|
-| 1 | Andrieș-Georgian Alin | 342B4 | ❌ Respins | |
-| 2 | Cioloca Alexandru | | ⚠️ Pre-admis | |
-| 3 | Codrescu Radu | | ✅ Admis | |
-| 4 | Dumitru Denis-Marian | | 🚫 Pre-respins | |
-| 5 | Fota Robert-Daniel | | 🚫 Pre-respins | |
-| 6 | Grigore Vlad | Online | ⚠️ Pre-admis | |
-| 7 | Grădincia Roberto-Marius | | ✅ Admis | |
-| 8 | Manolescu Edward | 🎓 Pre-student Electronica | ⚠️ Pre-admis |  |
-| 9 | Marin Amalia-Elena | | ✅ Admis | |
-| 10 | Meshinsh Dalia | | ⚠️ Pre-admis | |
-| 11 | Paraschiv Constantin | | ❌ Respins | |
-| 12 | Popescu Ștefan Lucian | | ✅ Admis | |
-| 13 | Trăistaru Alexandru Mihai | | ✅ Admis | |
-| 14 | Untea Robert | | ✅ Admis | |
-| 15 | Ungureanu Gabriel Constantin | Mecatronică / MA2 | ❌ Respins | |
-| 16 | Alin Marian | Pre-doctorat | ⚠️ Pre-admis | |
 
 
 
